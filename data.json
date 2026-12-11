@@ -1,58 +1,5 @@
 [
  {
-  "id": "26-109303",
-  "objet": "Mise en place de tribunes dans le cadre des cérémonies de sorties des élèves officiers et commissaires",
-  "acheteur": "Ecole Nationale Superieure de la Police",
-  "departement": "69 77",
-  "parution": "2026-11-11",
-  "date_limite": "2026-12-10T11:00:00+00:00",
-  "lien": "https://www.boamp.fr/pages/avis/?q=idweb:26-109303",
-  "dossier": "https://www.marches-publics.gouv.fr/entreprise/consultation/3101867?orgAcronyme=g6l",
-  "plateforme": "PLACE",
-  "lien_direct": true,
-  "reference": "2SCCE-2026-TRIBUNES",
-  "mail_acheteur": "ensp-service-juridique@interieur.gouv.fr",
-  "tel_acheteur": "04 72 53 18 80",
-  "mots": [
-   "tribune",
-   "evenementiel",
-   "ceremonie"
-  ],
-  "lots_fl": [
-   "Lot"
-  ],
-  "montant": null,
-  "statut": "sans montant",
-  "procedure": "Procédure Ouverte",
-  "famille": "Marchés européens"
- },
- {
-  "id": "26-110104",
-  "objet": "Organisation du spectacle de Noël pour des établissements du GHT SOMME LITTORAL SUD",
-  "acheteur": "CHU Amiens-Picardie (Etablissement support du GHT SLS)",
-  "departement": "80",
-  "parution": "2026-11-12",
-  "date_limite": "2026-12-10T12:00:00+00:00",
-  "lien": "https://www.boamp.fr/pages/avis/?q=idweb:26-110104",
-  "dossier": "https://www.marches-publics.gouv.fr/entreprise",
-  "plateforme": "PLACE",
-  "lien_direct": false,
-  "reference": "",
-  "mail_acheteur": "direction.achats-ght@chu-amiens.fr",
-  "tel_acheteur": "03 22 08 86 30",
-  "mots": [
-   "scene",
-   "spectacle"
-  ],
-  "lots_fl": [
-   "Lot unique (non précisé)"
-  ],
-  "montant": null,
-  "statut": "sans montant",
-  "procedure": "Procédure Adaptée",
-  "famille": "Marchés <90 k€ (MAPA)"
- },
- {
   "id": "26-114201",
   "objet": "Location et installation de structures évènementielles temporaires (Echafaudages et poutres structures)",
   "acheteur": "CITIA",
