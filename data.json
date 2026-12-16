@@ -26,5 +26,31 @@
   "statut": "sans montant",
   "procedure": "Procédure Ouverte",
   "famille": "Marchés européens"
+ },
+ {
+  "id": "26-121734",
+  "objet": "Gestion de la sécurité (incendie et sureté) des concerts à la Saline royale d’Arc-et-Senans du 19 au 28 juillet 2027",
+  "acheteur": "EPCC Saline royale",
+  "departement": "25 21 39 90",
+  "parution": "2026-12-16",
+  "date_limite": "",
+  "lien": "https://www.boamp.fr/pages/avis/?q=idweb:26-121734",
+  "dossier": "http://www.klekoon.com",
+  "plateforme": "Klekoon",
+  "lien_direct": false,
+  "reference": "",
+  "mail_acheteur": "nicolascombes@salineroyale.com",
+  "tel_acheteur": "03 81 54 45 36",
+  "mots": [
+   "scene",
+   "concert"
+  ],
+  "lots_fl": [
+   " 1 Entrées 2 Devants de scène + Fosse Or + Régie + Backstage + Catering + Loges 3 Intérieur du site "
+  ],
+  "montant": null,
+  "statut": "sans montant",
+  "procedure": "Procédure Adaptée",
+  "famille": "Marchés <90 k€ (MAPA)"
  }
 ]
