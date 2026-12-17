@@ -28,6 +28,32 @@
   "famille": "Marchés européens"
  },
  {
+  "id": "26-121966",
+  "objet": "PRESTATIONS NECESSAIRES A L’ORGANISATION DE L’EVENEMENT NATURE IS BIKE 2027 A ANGERS",
+  "acheteur": "ANGERS LOIRE TOURISME EXPO CONGRES",
+  "departement": "49",
+  "parution": "2026-12-17",
+  "date_limite": "2027-01-22T12:00:00+00:00",
+  "lien": "https://www.boamp.fr/pages/avis/?q=idweb:26-121966",
+  "dossier": "https://www.marches-securises.fr/",
+  "plateforme": "Marchés sécurisés",
+  "lien_direct": false,
+  "reference": "",
+  "mail_acheteur": "",
+  "tel_acheteur": "",
+  "mots": [
+   "structure scenique",
+   "evenement"
+  ],
+  "lots_fl": [
+   "Location de matériel et exécution de prestations de sonorisations, lumière, vidéo et structure scéni"
+  ],
+  "montant": null,
+  "statut": "sans montant",
+  "procedure": "Procédure Ouverte",
+  "famille": "Marchés entre 90 k€ et seuils européens"
+ },
+ {
   "id": "26-121734",
   "objet": "Gestion de la sécurité (incendie et sureté) des concerts à la Saline royale d’Arc-et-Senans du 19 au 28 juillet 2027",
   "acheteur": "EPCC Saline royale",
