@@ -78,5 +78,31 @@
   "statut": "sans montant",
   "procedure": "Procédure Adaptée",
   "famille": "Marchés <90 k€ (MAPA)"
+ },
+ {
+  "id": "26-122491",
+  "objet": "Reconstruction du centre culturel de Cassis",
+  "acheteur": "VILLE DE CASSIS",
+  "departement": "13",
+  "parution": "2026-12-19",
+  "date_limite": "",
+  "lien": "https://www.boamp.fr/pages/avis/?q=idweb:26-122491",
+  "dossier": "https://cassis.sudest-marchespublics.com",
+  "plateforme": "cassis.sudest-marchespublics.com",
+  "lien_direct": false,
+  "reference": "AOR 2026-13",
+  "mail_acheteur": "l.desena@cassis.fr",
+  "tel_acheteur": "04 42 18 36 66",
+  "mots": [
+   "gradin",
+   "spectacle"
+  ],
+  "lots_fl": [
+   "Lot"
+  ],
+  "montant": null,
+  "statut": "sans montant",
+  "procedure": "Procédure Restreinte",
+  "famille": "Marchés européens"
  }
 ]
