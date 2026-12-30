@@ -54,6 +54,32 @@
   "famille": "Marchés entre 90 k€ et seuils européens"
  },
  {
+  "id": "26-125562",
+  "objet": "Location, installation et retrait de plateformes échafaudage à l'occasion de la Fête du Lac d'Annecy",
+  "acheteur": "Ville d'Annecy",
+  "departement": "74",
+  "parution": "2026-12-29",
+  "date_limite": "2027-01-29T12:00:00+00:00",
+  "lien": "https://www.boamp.fr/pages/avis/?q=idweb:26-125562",
+  "dossier": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematent.login&type=Dce&Idm=1921541",
+  "plateforme": "marches-publics.info",
+  "lien_direct": false,
+  "reference": "",
+  "mail_acheteur": "",
+  "tel_acheteur": "04 85 46 79 21",
+  "mots": [
+   "echafaudage",
+   "fete"
+  ],
+  "lots_fl": [
+   "Lot unique (non précisé)"
+  ],
+  "montant": null,
+  "statut": "sans montant",
+  "procedure": "Procédure Ouverte",
+  "famille": "Marchés entre 90 k€ et seuils européens"
+ },
+ {
   "id": "26-121734",
   "objet": "Gestion de la sécurité (incendie et sureté) des concerts à la Saline royale d’Arc-et-Senans du 19 au 28 juillet 2027",
   "acheteur": "EPCC Saline royale",
